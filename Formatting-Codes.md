@@ -9,10 +9,9 @@ Forms a literal ampersand.
 
 ---
 
-The `0-9a-fklmnor` formatter codes are from the [Minecraft Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes).
-
+The `0-9a-fklmnor` formatter codes are from the [Minecraft Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes).  
 However, text colors don't correspond 1:1 with dye colors, 
-so here's a chart explaining what each formatter code does:
+so here's a chart explaining what the plugin does:
 
 code|color||code|color||code|effect
 -|-|-|-|-|-|-|-
